@@ -24,6 +24,10 @@
                 sortOrder="-20"
                 name="preload_categories_collections"
                 type="MageSuite\PerformanceProduct\Plugin\ConfigurableProduct\Model\Product\Type\Configurable\PreloadCategoriesCollections"/>
+        <plugin
+                sortOrder="-1"
+                name="reuse_data_cached_on_product"
+                type="MageSuite\PerformanceProduct\Plugin\ConfigurableProduct\Model\Product\Type\Configurable\ReuseDataCachedOnProduct"/>
     </type>
 
     <type name="Magento\Bundle\Model\Product\Type">
